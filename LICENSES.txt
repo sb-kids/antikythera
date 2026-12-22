@@ -1,0 +1,13 @@
+SCENE 01 - The Mystery Beneath the Sea
+Standalone WebGL page. Open index.html directly, or serve the folder from any static URL.
+
+Third-party code:
+  three.js r160 (MIT License, (c) 2010-2023 three.js authors) - vendor/three.min.js
+    source: https://unpkg.com/three@0.160.0/build/three.min.js
+
+Everything else (geometry, textures, materials, lighting, post-processing, camera path)
+is generated procedurally at load time by the files in js/. No images, models, fonts or
+audio files are bundled, so there are no other asset licences to clear.
+
+Runtime: single continuous camera move, ~114 s, then it loops seamlessly.
+Best viewed full screen at 16:9. No controls, no text on screen.
